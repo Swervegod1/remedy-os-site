@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Sitemap: https://swervegod1.github.io/remedy-os-site/sitemap.xml
+
+# Remedy OS — Analog-First Digital Wellbeing
+# Kickstarter campaign landing page
+# Built by Stemple Media Group, Virginia Beach VA

@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: remedy-os-campaign
+    runtime: static
+    branch: campaign-landing
+    autoDeployTrigger: commit
+    buildCommand: >-
+      mkdir -p dist && sed "s|https://remedy-os-campaign.onrender.com/|${RENDER_EXTERNAL_URL%/}/|g" index.html > dist/index.html
+    staticPublishPath: ./dist
